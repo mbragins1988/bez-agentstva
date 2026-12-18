@@ -237,6 +237,13 @@ async def main():
         raise RuntimeError("Не задан MAX_BOT_TOKEN в файле .env")
     await dp.start_polling(bot)
 
+    @dp.message_created(F.message.body.text == "/admin")
+    async def cmd_admin(event: MessageCreated):
+        await event.message.answer(
+            f"Ваш ID пользователя для уведомлений:\n`{event.message.sender.user_id}`\n\n"
+            "Передайте это число разработчику для добавления в .env"
+        )
+
 
 if __name__ == "__main__":
     asyncio.run(main())

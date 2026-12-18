@@ -360,7 +360,7 @@ export default function App() {
           <p className="text-slate-400 mb-8">Остались вопросы? Напишите нам в мессенджер или позвоните</p>
           <div className="flex flex-col sm:flex-row justify-center items-center gap-6 mb-8 text-lg">
             <a href="tel:+79000000000" className="hover:text-emerald-400 transition">
-              +7 (900) 000-00-00
+              +7 (912) 644-94-85
             </a>
             <a href="mailto:olyaderyabina@yandex.ru" className="hover:text-emerald-400 transition">
               olyaderyabina@yandex.ru

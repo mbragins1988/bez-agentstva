@@ -13,6 +13,9 @@ class Settings(BaseSettings):
     SMTP_PASS: str = ""
     OWNER_EMAIL: str = "olyaderyabina@yandex.ru"
 
+    MAX_BOT_TOKEN: str = ""
+    OWNER_MAX_CHAT_ID: str = ""
+
     @property
     def database_url(self) -> str:
         return (
@@ -23,3 +26,4 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
 settings = Settings()
+
