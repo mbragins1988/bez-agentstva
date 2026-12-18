@@ -30,6 +30,15 @@ services:
     depends_on:
       db:
         condition: service_healthy
+    
+  bot:
+    build: ./bot
+    container_name: bez_agentstva_bot
+    restart: always
+    env_file:
+      - .env
+    depends_on:
+      - web
 
 volumes:
   postgres_data:
