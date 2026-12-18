@@ -1,4 +1,4 @@
-# Этап 1: Сборка React-приложения
+# Этап 1: Сборка React-приложения.
 FROM node:20-alpine AS frontend-builder
 WORKDIR /frontend
 COPY frontend/package.json ./
